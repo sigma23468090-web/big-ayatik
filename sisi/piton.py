@@ -1,5 +1,4 @@
-i=int(input())
-if i>18:
-    print("доступ разрешен")
-else:
-    print("еще маловат")
+a=input()
+b=int(input())
+for i in range(b):
+    print(a)
