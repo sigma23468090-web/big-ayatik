@@ -1,5 +1,6 @@
-i=int(input())
-if i>18:
-    print("доступ разрешен")
+a=int(input())
+b=int(input())
+if a>b:
+    print(a)
 else:
-    print("еще маловат")
+    print(b)
