@@ -1,2 +1,3 @@
-i=input()
-print(f"Привет,{i}!")
+i=int(input())
+nice=i**2
+print(f"Квадрат числа {i} равен {nice}")
