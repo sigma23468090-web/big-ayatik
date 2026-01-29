@@ -1,5 +1,5 @@
-a=int(input())
-if a>10 and a<20:
-    print("в диапазоне")
+a=input()
+if len(a)>5:
+    print("ДЛИННЫЙ")
 else:
-    print("не в диапазоне")
+    print("КОРОТКИЙ")
