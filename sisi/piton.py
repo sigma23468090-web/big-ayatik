@@ -1,4 +1,3 @@
-i=1
-while i<=5:
-    print(i, end="")
-    i+=1
+a=int(input())
+b=int(input())
+print(f"{a} + {b} = {a+b}")
