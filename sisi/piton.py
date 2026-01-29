@@ -1,3 +1,5 @@
 i=int(input())
-nice=i**2
-print(f"Квадрат числа {i} равен {nice}")
+if i>18:
+    print("доступ разрешен")
+else:
+    print("еще маловат")
