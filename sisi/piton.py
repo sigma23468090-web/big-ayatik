@@ -1,8 +1,4 @@
-n=input()
-while 5:
-    if n=="phyton123":
-        print("верно")
-        break
-    else:
-        print("неверно")
-        n=input()
+i=1
+while i<=5:
+    print(i, end="")
+    i+=1
