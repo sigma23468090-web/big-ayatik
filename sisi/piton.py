@@ -1,5 +1,7 @@
-i=int(input())
-if i%2==0:
-    print("четное")
+a=int(input())
+if a>0:
+    print("+")
+elif a<0:
+    print("-")
 else:
-    print("нечетное")
+    print("0")
