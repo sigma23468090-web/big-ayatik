@@ -1,5 +1,5 @@
-a=input()
-if a=="суббота" or a=="воскресенье":
-    print("выходной")
+a=int(input())
+if a%3==0:
+    print("да")
 else:
-    print("рабочий день")
+    print("нет")
