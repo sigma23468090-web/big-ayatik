@@ -1,5 +1,5 @@
-n=input()
-if n[0]=="а":
-    print("yes")
+n=int(input("Введите число: "))
+if n==7:
+    print("Счастливое число")
 else:
-    print("no")
+    print("Обычное число")
