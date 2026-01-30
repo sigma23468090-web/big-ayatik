@@ -1,4 +1,4 @@
-n=int(input())
-while n>=0:
-    print(n)
-    n-=1
+a = float(input())
+b = float(input())
+result = (a + b) / 2
+print(result)
