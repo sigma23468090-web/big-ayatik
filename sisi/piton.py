@@ -1,3 +1,3 @@
-x = int(input())
-if not x:
-    print("Это ноль")
+for i in range(1, 11):
+    im=i*2
+    print(im)
