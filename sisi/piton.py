@@ -1,4 +1,5 @@
-a = float(input())
-b = float(input())
-result = (a + b) / 2
-print(result)
+n=input("введите логин: ")
+if n!="admin":
+    print("ошибка логина") 
+else:
+    print("логин верен")
