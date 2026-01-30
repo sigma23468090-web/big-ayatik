@@ -1,5 +1,4 @@
-n=input()
-if "а" in n:
-    print("найдено")
-else:
-    print("не найдено")
+while True:
+    n=input("введите слово:")
+    if n=="стоп":
+        break
