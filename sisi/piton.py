@@ -1,3 +1,7 @@
-for i in range(1,5):
-    figma=i**2
-    print(figma)
+n=int(input("Введите температуру: "))
+if n<0:
+    print("мороз")
+elif n>25:
+    print("жара")
+else:
+    print("нормально")
