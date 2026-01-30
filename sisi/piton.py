@@ -1,2 +1,5 @@
 n=input()
-print(f"{n[0]}")
+if n[0]=="а":
+    print("yes")
+else:
+    print("no")
