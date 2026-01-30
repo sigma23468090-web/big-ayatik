@@ -1,6 +1,3 @@
-a=int(input())
-b=int(input())
-if a>b:
-    print(a-b)
-else:
-    print(b-a)
+name=input("имя: ")
+job=input("работа: ")
+print(f"Привет, {name}! Ты работаешь {job}.")
