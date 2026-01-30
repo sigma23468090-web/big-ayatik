@@ -1,4 +1,2 @@
-while True:
-    n=input("введите слово:")
-    if n=="стоп":
-        break
+n=int(input())
+print(f"{n*10}")
