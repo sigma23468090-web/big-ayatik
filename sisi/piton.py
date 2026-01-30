@@ -1,5 +1,3 @@
-n=input("введите логин: ")
-if n!="admin":
-    print("ошибка логина") 
-else:
-    print("логин верен")
+for i in range(1,5):
+    figma=i**2
+    print(figma)
