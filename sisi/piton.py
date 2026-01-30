@@ -1,5 +1,7 @@
-n=input("Введите строку: ")
-if n=="":
-    print("Пустая строка")
+a=int(input())
+b=int(input())
+if a>0 and b>0:
+    gigi=a+b
+    print(gigi)
 else:
-    print("Непустая строка")
+    print("лол кек чебурек")
