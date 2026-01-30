@@ -1,4 +1,3 @@
-a=int(input())
-while a<100:
-    a=a*2
-print(a)
+x = int(input())
+if not x:
+    print("Это ноль")
